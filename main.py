@@ -13,7 +13,7 @@ def load_entry():
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.txt")
     try:
         with open(path, "r", encoding="utf-8") as f:
-            text = f.read().strip()
+            text = f.read().strip("\n").strip()
         if text:
             return text
     except OSError:
